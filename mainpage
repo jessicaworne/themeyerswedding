@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Save the Date</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Young+Serif&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #e6ebd9; /* Light green background */
+    }
+    .font-avenir {
+      font-family: Avenir, sans-serif;
+    }
+    .font-young {
+      font-family: 'Young Serif', serif;
+    }
+  </style>
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen p-6">
+
+  <!-- Header -->
+  <h1 class="text-4xl md:text-6xl tracking-widest mb-10 font-avenir">
+    SAVE THE DATE
+  </h1>
+
+  <!-- Invitation Info -->
+  <div class="text-center mb-16">
+    <p class="font-young text-xl md:text-2xl leading-relaxed">
+      We’re getting married on <br />
+      <span class="block mt-2">6 October 2026</span>
+      <span class="block mt-2">at Three o’clock in the afternoon</span>
+      <span class="block mt-2">at Ravensthorpe Estate</span>
+      <span class="block mt-2">56 Tongarra Road</span>
+      <span class="block mt-2">Albion Park</span>
+      <span class="block mt-2">New South Wales 2527</span>
+    </p>
+  </div>
+
+  <!-- RSVP Form -->
+  <div class="w-full max-w-md bg-white shadow-lg rounded-2xl p-6">
+    <h2 class="text-2xl font-semibold mb-4 text-center">RSVP</h2>
+    <form
+      action="https://docs.google.com/forms/d/e/your-google-form-id/formResponse"
+      method="POST"
+      target="_blank"
+      class="flex flex-col space-y-4"
+    >
+      <input
+        type="text"
+        name="entry.123456"  <!-- Replace with your Google Form field ID -->
+        placeholder="Your Name"
+        required
+        class="border rounded-lg p-2"
+      />
+      <input
+        type="email"
+        name="entry.654321"  <!-- Replace with your Google Form field ID -->
+        placeholder="Your Email"
+        required
+        class="border rounded-lg p-2"
+      />
+      <select
+        name="entry.987654"  <!-- Replace with your Google Form field ID -->
+        required
+        class="border rounded-lg p-2"
+      >
+        <option value="">Will you attend?</option>
+        <option value="Yes">Yes</option>
+        <option value="No">No</option>
+      </select>
+      <button
+        type="submit"
+        class="bg-[#e6ebd9] text-black font-semibold py-2 rounded-lg shadow"
+      >
+        Submit
+      </button>
+    </form>
+  </div>
+
+</body>
+</html>
